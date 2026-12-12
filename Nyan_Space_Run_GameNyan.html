@@ -584,17 +584,42 @@
   /* El rojo antiguo (::before) se sustituye por la cruceta completa de abajo */
   #gb-controls-outside .dpad::before { content: none; display: none; }
   /* Cruceta completa ajustada a la silueta negra: 7x7 celdas, una celda = 0,02 del ancho de la consola */
-  #gb-controls-outside #dpad-art {
+  /* Cruceta: una pieza por flecha (7x7 celdas), para que cada una se oscurezca al pulsarla */
+  #gb-controls-outside .dpad-art {
     position: absolute;
     z-index: -1;
     left: calc(-16.667% - 0.5px);
     top: calc(4.762% - 0.5px);
     width: calc(66.667% + 1px);
     height: calc(66.667% + 1px);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 7 7%22 preserveAspectRatio=%22none%22 shape-rendering=%22crispEdges%22%3E%3Crect x=%221.94%22 y=%22-0.06%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%222.94%22 y=%22-0.06%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%223.94%22 y=%22-0.06%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%221.94%22 y=%220.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%222.94%22 y=%220.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%223.94%22 y=%220.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%222.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%224.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%225.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%223.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%224.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%225.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%224.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%225.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%222.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%221.94%22 y=%224.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%222.94%22 y=%224.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%223.94%22 y=%224.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%221.94%22 y=%225.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%222.94%22 y=%225.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%223.94%22 y=%225.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%22-0.06%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%220.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%22-0.06%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%220.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%221.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%22-0.06%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%220.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3C/svg%3E");
     background-size: 100% 100%;
     background-repeat: no-repeat;
     pointer-events: none;
+  }
+  #gb-controls-outside #art-up { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 7 7%22 preserveAspectRatio=%22none%22 shape-rendering=%22crispEdges%22%3E%3Crect x=%221.94%22 y=%22-0.06%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%222.94%22 y=%22-0.06%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%223.94%22 y=%22-0.06%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%221.94%22 y=%220.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%222.94%22 y=%220.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%223.94%22 y=%220.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3Crect x=%222.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ff0000%22/%3E%3C/svg%3E"); }
+  #gb-controls-outside #art-right { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 7 7%22 preserveAspectRatio=%22none%22 shape-rendering=%22crispEdges%22%3E%3Crect x=%224.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%225.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%223.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%224.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%225.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%224.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3Crect x=%225.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffc107%22/%3E%3C/svg%3E"); }
+  #gb-controls-outside #art-down { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 7 7%22 preserveAspectRatio=%22none%22 shape-rendering=%22crispEdges%22%3E%3Crect x=%222.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%221.94%22 y=%224.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%222.94%22 y=%224.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%223.94%22 y=%224.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%221.94%22 y=%225.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%222.94%22 y=%225.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3Crect x=%223.94%22 y=%225.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23ffeb3b%22/%3E%3C/svg%3E"); }
+  #gb-controls-outside #art-left { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 7 7%22 preserveAspectRatio=%22none%22 shape-rendering=%22crispEdges%22%3E%3Crect x=%22-0.06%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%220.94%22 y=%221.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%22-0.06%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%220.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%221.94%22 y=%222.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%22-0.06%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3Crect x=%220.94%22 y=%223.94%22 width=%221.12%22 height=%221.12%22 fill=%22%23cddc39%22/%3E%3C/svg%3E"); }
+  /* Pulsada: igual que A, B, START y SELECT (más oscura y 1 px más abajo) */
+  #gb-controls-outside .dpad:has(#btn-up:active, #btn-up.pressed) #art-up,
+  #gb-controls-outside .dpad:has(#btn-right:active, #btn-right.pressed) #art-right,
+  #gb-controls-outside .dpad:has(#btn-down:active, #btn-down.pressed) #art-down,
+  #gb-controls-outside .dpad:has(#btn-left:active, #btn-left.pressed) #art-left {
+    transform: translateY(1px);
+    filter: brightness(0.85);
+  }
+  /* Sin resaltado azul del navegador al tocar */
+  #gb-controls-outside .dpad-btn,
+  #gb-controls-outside .dpad-btn:active,
+  #gb-controls-outside .dpad-btn:focus,
+  #gb-controls-outside .dpad-btn.pressed {
+    background: transparent;
+    transform: none;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
   }
   /* Zonas de toque: cada botón cubre su brazo y la mitad diagonal del centro */
   #gb-controls-outside .dpad-btn {
@@ -617,6 +642,98 @@
     pointer-events: none;
   }
 
+  /* ===== SKINS: todo dentro de la pantalla de la GameNyan ===== */
+  #game-wrap { --u: calc(((100vw - 28px) / 0.48) * 0.0024); } /* 1u = 1% del ancho de la pantalla */
+  #skins-badge {
+    display: none;
+    position: absolute;
+    left: 50%;
+    bottom: calc(var(--u) * 3.5);
+    transform: translateX(-50%);
+    padding: calc(var(--u) * 1.2) calc(var(--u) * 3.4);
+    font-family: inherit;
+    font-size: calc(var(--u) * 4.4);
+    font-weight: bold;
+    white-space: nowrap;
+    color: #05050d;
+    background: #ff85c0;
+    border: 2px solid #ffffff;
+    box-shadow: 2px 2px 0 #000;
+    pointer-events: none;
+    z-index: 11;
+  }
+  #overlay:not([style*="display: none"]) ~ #skins-badge { display: block; }
+  #overlay { padding-bottom: calc(var(--u) * 16); gap: calc(var(--u) * 5); }
+
+  #skins-menu {
+    display: none;
+    position: absolute;
+    inset: 0;
+    z-index: 30;
+    flex-direction: column;
+    gap: calc(var(--u) * 1.6);
+    padding: calc(var(--u) * 3.2);
+    background: #05050d;
+    color: #d0d0f0;
+    font-size: calc(var(--u) * 4.4);
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  #skins-menu.open { display: flex; }
+  .sk-head { display: flex; justify-content: space-between; align-items: baseline; font-weight: bold; text-shadow: 2px 2px 0 #000; }
+  .sk-title { color: #ff85c0; font-size: calc(var(--u) * 6.2); }
+  .sk-points { color: #ffe600; font-size: calc(var(--u) * 4.6); }
+  #sk-list { display: flex; flex-direction: column; gap: calc(var(--u) * 1.6); flex: 1; min-height: 0; }
+  .sk-row {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 2.4);
+    flex: 1;
+    min-height: 0;
+    padding: 0 calc(var(--u) * 2);
+    border: 2px solid #2a2a4a;
+    background: #0d0d26;
+  }
+  .sk-row.sel { border-color: #00f5d4; background: #14143a; }
+  .sk-row.locked .sk-prev { opacity: 0.45; }
+  .sk-prev { width: calc(var(--u) * 22); height: calc(var(--u) * 14); image-rendering: pixelated; flex: none; }
+  .sk-info { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+  .sk-name { font-weight: bold; color: #ffffff; font-size: calc(var(--u) * 5); white-space: nowrap; }
+  .sk-state { font-size: calc(var(--u) * 4); color: #ffe600; white-space: nowrap; }
+  .sk-state.use { color: #00f5d4; }
+  .sk-state.own { color: #9ad0ff; }
+  .sk-state.no  { color: #ff8a8a; }
+  #sk-hint { min-height: calc(var(--u) * 9); font-size: calc(var(--u) * 3.6); line-height: 1.25; text-align: center; color: #9a9ac4; }
+  #sk-hint.msg { color: #00f5d4; font-weight: bold; font-size: calc(var(--u) * 4.4); }
+  #sk-hint.err { color: #ff8a8a; font-weight: bold; font-size: calc(var(--u) * 4.4); }
+  #sk-confirm {
+    display: none;
+    position: absolute;
+    inset: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--u) * 6);
+    padding: calc(var(--u) * 8);
+    background: #05050d;
+    text-align: center;
+  }
+  #sk-confirm.open { display: flex; }
+  #sk-confirm p { color: #ffffff; font-size: calc(var(--u) * 5.6); line-height: 1.3; font-weight: bold; }
+  #sk-confirm .sk-btns { display: flex; gap: calc(var(--u) * 6); }
+  .sk-btn {
+    padding: calc(var(--u) * 1.8) calc(var(--u) * 5);
+    font-size: calc(var(--u) * 5.2);
+    font-weight: bold;
+    color: #05050d;
+    border: 2px solid #ffffff;
+    box-shadow: 2px 2px 0 #000;
+    pointer-events: none;
+  }
+  .sk-btn.yes { background: #00f5d4; }
+  .sk-btn.no  { background: #ff6b6b; }
+
 </style>
 </head>
 <body>
@@ -633,6 +750,16 @@
       <p>Usa ▲ y ▼ en la cruceta para moverte.</p>
       <button id="start-btn" type="button" aria-disabled="true">JUGAR (start)</button>
     </div>
+    <div id="skins-badge" aria-hidden="true">SKINS (select)</div>
+    <div id="skins-menu" aria-hidden="true">
+      <div class="sk-head"><span class="sk-title">SKINS</span><span class="sk-points" id="sk-points">PUNTOS: 0</span></div>
+      <div id="sk-list"></div>
+      <div id="sk-hint"></div>
+      <div id="sk-confirm">
+        <p id="sk-confirm-text"></p>
+        <div class="sk-btns"><span class="sk-btn yes">SÍ (A)</span><span class="sk-btn no">NO (B)</span></div>
+      </div>
+    </div>
   </div>
   </div>
 
@@ -641,7 +768,10 @@
   <div id="gb-controls-outside">
     <div class="dpad-group">
       <div class="dpad">
-        <i id="dpad-art" aria-hidden="true"></i>
+        <i id="art-up" class="dpad-art" aria-hidden="true"></i>
+        <i id="art-right" class="dpad-art" aria-hidden="true"></i>
+        <i id="art-down" class="dpad-art" aria-hidden="true"></i>
+        <i id="art-left" class="dpad-art" aria-hidden="true"></i>
         <button id="btn-up" class="dpad-btn" aria-label="Arriba">▲</button>
         <button id="btn-left" class="dpad-btn" aria-label="Izquierda" tabindex="-1">◄</button>
         <div class="dpad-center"></div>
@@ -796,6 +926,7 @@ function resumeGame() {
 }
 
 startAction.addEventListener('click', () => {
+  if (typeof menuOpen !== 'undefined' && menuOpen) return;
   if (!running) resetGame();
   else if (paused) resumeGame();
   else pauseGame();
@@ -851,23 +982,140 @@ window.addEventListener('keyup', (e) => {
   if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') btnDown.classList.remove('pressed');
 });
 
+// ───────────── SKINS ─────────────
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+let wallet = Number(store.get('nyan_space_points', 0)) || 0;
+function addScore(n) {
+  score += n;
+  scoreEl.textContent = 'PUNTOS: ' + score;
+  wallet += n;                              // los puntos de partida se acumulan para comprar skins
+  store.set('nyan_space_points', wallet);
+}
+
+// Paleta original de los sprites de Nyan
+const PAL = {
+  frost: [247, 131, 251], crust: [255, 245, 163], sprink: [255, 99, 153],
+  gray: [158, 158, 158], cheek: [252, 168, 175], white: [255, 255, 255]
+};
+function kindOf(r, g, b) {
+  for (const k in PAL) { const p = PAL[k]; if (p[0] === r && p[1] === g && p[2] === b) return k; }
+  return null; // negro (contorno) u otros: se dejan igual
+}
+const hexRGB = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+function recolor(src, fn) {
+  const c = document.createElement('canvas');
+  c.width = src.width; c.height = src.height;
+  const x = c.getContext('2d');
+  x.imageSmoothingEnabled = false;
+  const img = src.getContext('2d').getImageData(0, 0, src.width, src.height);
+  const d = img.data;
+  for (let i = 0; i < d.length; i += 4) {
+    if (d[i + 3] === 0) continue;
+    const k = kindOf(d[i], d[i + 1], d[i + 2]);
+    if (!k) continue;
+    const p = (i / 4) | 0;
+    const out = fn(k, p % src.width, (p / src.width) | 0);
+    if (out) { d[i] = out[0]; d[i + 1] = out[1]; d[i + 2] = out[2]; }
+  }
+  x.putImageData(img, 0, 0);
+  return c;
+}
+function inPoly(px, py, pts) {
+  let inside = false;
+  for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+    const xi = pts[i][0], yi = pts[i][1], xj = pts[j][0], yj = pts[j][1];
+    if (((yi > py) !== (yj > py)) && (px < (xj - xi) * (py - yi) / (yj - yi) + xi)) inside = !inside;
+  }
+  return inside;
+}
+const mk = (h) => hexRGB(h);
+
+// Flashycat: Nyan Cat Flash (traje rojo, rayo amarillo)
+const BOLT = [[76, 28], [88, 28], [80, 54], [91, 54], [66, 92], [74, 62], [62, 62]];
+const flashBody = (src) => recolor(src, (k, x, y) => {
+  if (k === 'frost') return inPoly(x, y, BOLT) ? mk('#ffe000') : mk('#e3191f');
+  if (k === 'crust') return mk('#ffcf00');
+  if (k === 'sprink') return mk('#ff8a00');
+  if (k === 'gray') return mk('#ffcf00');
+});
+const flashHead = (src) => recolor(src, (k) => {
+  if (k === 'gray') return mk('#e3191f');
+  if (k === 'cheek') return mk('#ffcf00');
+});
+
+// Sonicat: Nyan Cat estilo Sonic (azul, anillos dorados, zapatillas rojas)
+const sonicBody = (src) => recolor(src, (k) => {
+  if (k === 'frost') return mk('#2457e6');
+  if (k === 'crust') return mk('#8fb2ff');
+  if (k === 'sprink') return mk('#ffd54a');
+  if (k === 'gray') return mk('#e53935');
+});
+const sonicHead = (src) => recolor(src, (k) => {
+  if (k === 'gray') return mk('#2457e6');
+  if (k === 'cheek') return mk('#f4c7a1');
+});
+// Tac Nayn: el gato malvado (gris oscuro, cuerpo de gofre, ojos rojos)
+const tacBody = (src) => recolor(src, (k, x, y) => {
+  if (k === 'frost') return ((x % 9) < 2 || (y % 9) < 2) ? mk('#7a4716') : mk('#c98a35');
+  if (k === 'crust') return mk('#8a5420');
+  if (k === 'sprink') return mk('#5a3010');
+  if (k === 'gray') return mk('#3b3b3b');
+});
+const tacHead = (src) => recolor(src, (k) => {
+  if (k === 'gray') return mk('#5b5b5b');
+  if (k === 'cheek') return mk('#8b1c1c');
+  if (k === 'white') return mk('#ff2a2a');
+});
+
+const SKINS = [
+  { id: 'nyan',      name: 'NYAN CAT',  price: 0,    body: bodyFrames, head: headFrames, trail: rainbowColors },
+  { id: 'flashycat', name: 'FLASHYCAT', price: 1200, body: bodyFrames.map(flashBody), head: headFrames.map(flashHead),
+    trail: ['#ffe000', '#ffb300', '#ff7a00', '#e3191f', '#ff7a00', '#ffb300'] },
+  { id: 'sonicat',   name: 'SONICAT',   price: 3000, body: bodyFrames.map(sonicBody), head: headFrames.map(sonicHead),
+    trail: ['#2457e6', '#4d86ff', '#9cc2ff', '#ffffff', '#9cc2ff', '#4d86ff'] },
+  { id: 'tacnayn',   name: 'TAC NAYN',  price: 5000, body: bodyFrames.map(tacBody), head: headFrames.map(tacHead),
+    trail: ['#1c1c1c', '#3a3a3a', '#5a5a5a', '#7a7a7a', '#5a5a5a', '#3a3a3a'] }
+];
+const SKIN_BY_ID = {};
+SKINS.forEach((sk) => { SKIN_BY_ID[sk.id] = sk; });
+
+let owned = new Set(['nyan']);
+try { JSON.parse(store.get('nyan_space_owned', '[]')).forEach((id) => { if (SKIN_BY_ID[id]) owned.add(id); }); } catch (e) {}
+let currentSkin = store.get('nyan_space_skin', 'nyan');
+if (!SKIN_BY_ID[currentSkin] || !owned.has(currentSkin)) currentSkin = 'nyan';
+function saveSkins() {
+  store.set('nyan_space_owned', JSON.stringify(Array.from(owned)));
+  store.set('nyan_space_skin', currentSkin);
+  store.set('nyan_space_points', wallet);
+}
+
+function drawSkinSprite(c, skin, frame, ox, oy, s) {
+  const body = skin.body[frame % skin.body.length];
+  const head = skin.head[frame % skin.head.length];
+  const hx = ox + 67.31 * s, hy = oy + 18.97 * s;
+  c.drawImage(body, ox, oy, 128 * s, 92 * s);
+  if (skin.back) skin.back(c, hx, hy, s);
+  c.drawImage(head, hx, hy, 80.46 * s, 69.49 * s);
+}
+
 function drawNyanPlayer() {
+  const skin = SKIN_BY_ID[currentSkin] || SKINS[0];
   const frame = Math.floor(tick / 5);
-  const currentBody = bodyFrames[frame % bodyFrames.length];
-  const currentHead = headFrames[frame % headFrames.length];
 
   for (let i = 0; i < trail.length; i++) {
     const seg = trail[i];
     const wave = ((Math.floor(i / 4) + frame) % 2 === 0) ? 0 : 4;
     const stripeH = 7;
-    rainbowColors.forEach((col, cIdx) => {
+    skin.trail.forEach((col, cIdx) => {
       ctx.fillStyle = col;
       ctx.fillRect(seg.x + 12, seg.y + 10 + cIdx * stripeH + wave, 10, stripeH);
     });
   }
 
-  ctx.drawImage(currentBody, player.x - 32, player.y - 12, 128, 92);
-  ctx.drawImage(currentHead, player.x + 35.31, player.y + 6.97, 80.46, 69.49);
+  drawSkinSprite(ctx, skin, frame, player.x - 32, player.y - 12, 1);
 }
 
 function drawAsteroid(o) {
@@ -977,8 +1225,7 @@ function update() {
     }
     if (o.x + o.w < 0) {
       obstacles.splice(i, 1);
-      score += 10;
-      scoreEl.textContent = 'PUNTOS: ' + score;
+      addScore(10);
     }
   }
 
@@ -992,8 +1239,7 @@ function update() {
       player.y + player.h > c.y
     ) {
       collectibles.splice(i, 1);
-      score += 50;
-      scoreEl.textContent = 'PUNTOS: ' + score;
+      addScore(50);
       continue;
     }
     if (c.x + c.w < 0) collectibles.splice(i, 1);
@@ -1013,6 +1259,143 @@ function render() {
   collectibles.forEach(drawStarItem);
   obstacles.forEach(drawAsteroid);
 }
+
+
+// ───────────── MENÚ DE SKINS (SELECT abre, A compra/equipa, B sale) ─────────────
+const skMenu = document.getElementById('skins-menu');
+const skList = document.getElementById('sk-list');
+const skPoints = document.getElementById('sk-points');
+const skHint = document.getElementById('sk-hint');
+const skConfirm = document.getElementById('sk-confirm');
+const skConfirmText = document.getElementById('sk-confirm-text');
+const DEFAULT_HINT = '▲▼ elegir · A comprar / usar · B salir';
+let menuOpen = false;
+let menuIndex = 0;
+let confirmIndex = -1;
+let hintTimer = null;
+
+const skRows = SKINS.map((sk) => {
+  const row = document.createElement('div');
+  row.className = 'sk-row';
+  const prev = document.createElement('canvas');
+  prev.className = 'sk-prev';
+  prev.width = 130; prev.height = 84;
+  const pc = prev.getContext('2d');
+  pc.imageSmoothingEnabled = false;
+  drawSkinSprite(pc, sk, 0, 4, 2, 0.84);
+  const info = document.createElement('div');
+  info.className = 'sk-info';
+  const nm = document.createElement('span'); nm.className = 'sk-name'; nm.textContent = sk.name;
+  const st = document.createElement('span'); st.className = 'sk-state';
+  info.appendChild(nm); info.appendChild(st);
+  row.appendChild(prev); row.appendChild(info);
+  skList.appendChild(row);
+  return { row, st, sk };
+});
+
+function setHint(text, kind, ms) {
+  clearTimeout(hintTimer);
+  skHint.textContent = text;
+  skHint.className = kind || '';
+  if (ms) hintTimer = setTimeout(() => setHint(DEFAULT_HINT), ms);
+}
+
+function renderMenu() {
+  skPoints.textContent = 'PUNTOS: ' + wallet;
+  skRows.forEach((r, i) => {
+    const sk = r.sk;
+    r.row.classList.toggle('sel', i === menuIndex);
+    let txt, cls = 'sk-state';
+    if (sk.id === currentSkin) { txt = 'EN USO'; cls += ' use'; }
+    else if (owned.has(sk.id)) { txt = 'COMPRADA'; cls += ' own'; }
+    else if (wallet >= sk.price) { txt = sk.price + ' puntos'; }
+    else { txt = sk.price + ' puntos'; cls += ' no'; }
+    r.st.textContent = txt;
+    r.st.className = cls;
+    r.row.classList.toggle('locked', !owned.has(sk.id) && wallet < sk.price);
+  });
+}
+
+function openMenu() {
+  if (menuOpen) return;
+  if (running && !paused) pauseGame();     // si estabas jugando, se pausa
+  menuOpen = true;
+  menuIndex = Math.max(0, SKINS.findIndex((sk) => sk.id === currentSkin));
+  confirmIndex = -1;
+  skConfirm.classList.remove('open');
+  skMenu.classList.add('open');
+  setHint(DEFAULT_HINT);
+  renderMenu();
+}
+function closeMenu() {
+  menuOpen = false;
+  confirmIndex = -1;
+  skConfirm.classList.remove('open');
+  skMenu.classList.remove('open');
+}
+function toggleMenu() { menuOpen ? closeMenu() : openMenu(); }
+
+function menuMove(dir) {
+  if (!menuOpen || confirmIndex >= 0) return;
+  menuIndex = (menuIndex + dir + SKINS.length) % SKINS.length;
+  renderMenu();
+}
+function padA() {
+  if (!menuOpen) return;
+  if (confirmIndex >= 0) {                       // SÍ (A): comprar
+    const sk = SKINS[confirmIndex];
+    confirmIndex = -1;
+    skConfirm.classList.remove('open');
+    if (wallet >= sk.price) {
+      wallet -= sk.price;
+      owned.add(sk.id);
+      currentSkin = sk.id;
+      saveSkins();
+      setHint('¡' + sk.name + ' comprada y equipada!', 'msg', 2200);
+    }
+    renderMenu();
+    return;
+  }
+  const sk = SKINS[menuIndex];
+  if (owned.has(sk.id)) {
+    currentSkin = sk.id;
+    saveSkins();
+    setHint('¡' + sk.name + ' equipada!', 'msg', 1800);
+  } else if (wallet >= sk.price) {
+    confirmIndex = menuIndex;                    // pide confirmación
+    skConfirmText.textContent = '¿Quieres comprar ' + sk.name + ' por ' + sk.price + ' puntos?';
+    skConfirm.classList.add('open');
+  } else {
+    setHint('Te faltan ' + (sk.price - wallet) + ' puntos para ' + sk.name, 'err', 2200);
+  }
+  renderMenu();
+}
+function padB() {
+  if (!menuOpen) return;
+  if (confirmIndex >= 0) {                       // NO (B): cancelar
+    confirmIndex = -1;
+    skConfirm.classList.remove('open');
+    return;
+  }
+  closeMenu();                                   // B: salir del menú
+}
+
+document.getElementById('select-action').addEventListener('click', toggleMenu);
+document.getElementById('btn-a').addEventListener('pointerdown', padA);
+document.getElementById('btn-b').addEventListener('pointerdown', padB);
+btnUp.addEventListener('pointerdown', () => menuMove(-1));
+btnDown.addEventListener('pointerdown', () => menuMove(1));
+
+window.addEventListener('keydown', (e) => {
+  if (e.repeat) return;
+  const k = e.key;
+  if (k === 'e' || k === 'E') { toggleMenu(); return; }          // SELECT
+  if (!menuOpen) return;
+  if (k === 'ArrowUp' || k === 'w' || k === 'W') menuMove(-1);
+  else if (k === 'ArrowDown' || k === 's' || k === 'S') menuMove(1);
+  else if (k === 'Enter' || k === 'z' || k === 'Z') padA();      // A
+  else if (k === 'Escape' || k === 'x' || k === 'X') padB();     // B
+});
 
 function loop() {
   update();
